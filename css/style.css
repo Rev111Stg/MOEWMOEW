@@ -1,0 +1,384 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:
+linear-gradient(
+180deg,
+#02111d,
+#041a2d
+);
+
+font-family:
+Segoe UI,
+sans-serif;
+
+color:white;
+
+padding:20px;
+}
+
+h1{
+
+text-align:center;
+
+color:#ffd700;
+
+margin-bottom:10px;
+
+font-size:48px;
+}
+
+.subtitle{
+
+text-align:center;
+
+margin-bottom:25px;
+
+color:#ddd;
+}
+
+/* CHỌN BÀI */
+
+#card-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(180px,1fr));
+
+gap:15px;
+
+margin-bottom:30px;
+}
+
+.card{
+
+background:#152638;
+
+border:3px solid #666;
+
+border-radius:15px;
+
+overflow:hidden;
+
+cursor:pointer;
+
+transition:.2s;
+}
+
+.card.element-alent{
+    border-color:#ff4040;
+}
+
+.card.element-simon{
+    border-color:#4da3ff;
+}
+
+.card.element-trikle{
+    border-color:#ffd633;
+}
+
+.card.element-diari{
+    border-color:#bb66ff;
+}
+
+.card:hover{
+
+transform:translateY(-5px);
+}
+
+.card.selected{
+
+border-color:#00ff66;
+
+box-shadow:
+0 0 20px #00ff66;
+}
+
+.card img{
+
+width:100%;
+
+height:240px;
+
+object-fit:cover;
+}
+
+.card-info{
+
+padding:10px;
+
+text-align:center;
+}
+
+/* BUTTON */
+
+button{
+
+border:none;
+
+padding:12px 25px;
+
+border-radius:12px;
+
+font-weight:bold;
+
+cursor:pointer;
+}
+
+#battleBtn{
+
+display:block;
+
+margin:auto;
+
+background:#ffd700;
+}
+
+#attackBtn{
+
+background:#b60000;
+
+color:white;
+}
+
+#playAgainBtn{
+
+background:#7a5c00;
+
+color:white;
+}
+
+/* BATTLE */
+
+#battle-screen{
+display:none;
+}
+
+.battle-layout{
+
+display:grid;
+
+grid-template-columns:
+250px
+1fr
+250px;
+
+gap:20px;
+}
+
+.side-panel{
+
+background:#090909;
+
+border:2px solid #a07800;
+
+border-radius:15px;
+
+padding:15px;
+
+min-height:800px;
+}
+
+.side-panel h2{
+
+margin-bottom:15px;
+}
+
+.arena{
+
+background:
+radial-gradient(
+circle,
+#4c814f,
+#203823
+);
+
+border:2px solid #a07800;
+
+border-radius:20px;
+
+padding:20px;
+
+min-height:800px;
+}
+
+/* HP */
+
+.top-hp{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-bottom:40px;
+}
+
+.hp-box{
+
+width:340px;
+
+text-align:center;
+}
+
+.player-name{
+
+font-size:28px;
+
+font-weight:bold;
+
+margin-bottom:10px;
+}
+
+.hp-bar{
+
+height:22px;
+
+background:#222;
+
+border-radius:30px;
+
+overflow:hidden;
+
+border:1px solid #555;
+}
+
+.hp-fill{
+
+width:100%;
+
+height:100%;
+
+background:
+linear-gradient(
+90deg,
+#ff3434,
+#ff9f1c
+);
+
+transition:.3s;
+}
+
+/* CARD VS CARD */
+
+.battle-row{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:70px;
+}
+
+.vs{
+
+font-size:90px;
+
+font-weight:bold;
+
+color:gold;
+}
+
+.battle-card{
+
+width:260px;
+
+    border:4px solid #666;
+
+    border-radius:18px;
+
+    overflow:hidden; /* QUAN TRỌNG */
+
+    background:#111;
+}
+
+.battle-card img{
+
+width:100%;
+
+height:320px;
+
+object-fit:cover;
+}
+
+.battle-card .card-info{
+
+padding:15px;
+
+text-align:center;
+}
+
+/* HỆ */
+
+.element-alent{
+
+border:4px solid #ff4a4a;
+}
+
+.element-simon{
+
+border:4px solid #4da3ff;
+}
+
+.element-trikle{
+
+border:4px solid #ffd633;
+}
+
+.element-diari{
+
+border:4px solid #bb66ff;
+}
+
+/* ACTION */
+
+.actions{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+margin-top:40px;
+}
+
+#battle-log div{
+
+padding:8px;
+
+border-bottom:
+1px solid #333;
+}
+
+.item{
+
+background:#222;
+
+padding:10px;
+
+border-radius:8px;
+
+margin-bottom:10px;
+}
+
+.card{
+    border:3px solid #666;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+#turn-text{
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+    color:#ffd700;
+    margin-top:20px;
+}

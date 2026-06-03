@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Card Battle V4 Fantasy</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- CHỌN BÀI -->
+
+<div id="select-screen">
+
+    <h1>⚔️ MOEW MOEW BATTLE V4 FANTASY</h1>
+
+    <p class="subtitle">
+        Chọn một chiến binh moew để xuất trận
+    </p>
+
+    <div id="card-grid"></div>
+
+    <button id="battleBtn">
+        ⚔️ VÀO SÂN ĐẤU
+    </button>
+
+</div>
+
+<!-- CHIẾN ĐẤU -->
+
+<div id="battle-screen">
+
+    <div class="battle-layout">
+
+        <div class="side-panel">
+
+            <h2>📜 Nhật Ký</h2>
+
+            <div id="battle-log"></div>
+
+        </div>
+
+        <div class="arena">
+
+            <div class="top-hp">
+
+                <div class="hp-box">
+
+                    <div class="player-name">
+                        🤖 MÁY
+                    </div>
+
+                    <div class="hp-bar">
+                        <div id="enemy-hp-fill" class="hp-fill"></div>
+                    </div>
+
+                    <div id="enemy-hp">
+                        50/50
+                    </div>
+
+                </div>
+
+                <div class="hp-box">
+
+                    <div class="player-name">
+                        😀 BẠN
+                    </div>
+
+                    <div class="hp-bar">
+                        <div id="player-hp-fill" class="hp-fill"></div>
+                    </div>
+
+                    <div id="player-hp">
+                        50/50
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="battle-row">
+
+                <div id="enemy-card"></div>
+
+                <div class="vs">
+                    VS
+                </div>
+
+                <div id="player-card"></div>
+
+            </div>
+
+            <div class="actions">
+		<div id="turn-text">
+  		  Lượt của bạn
+		</div>
+
+                <button id="attackBtn">
+                    ⚔️ TẤN CÔNG
+                </button>
+
+                <button id="playAgainBtn">
+                    🔄 CHƠI NỮA
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="side-panel">
+
+            <h2>🎒 Kho Vật Phẩm</h2>
+
+            <div id="inventory"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/game.js"></script>
+
+</body>
+</html>
