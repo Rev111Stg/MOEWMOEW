@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Card Battle V4 Fantasy</title>
+<title>MOEW MOEW BATTLE V4 FANTASY</title>
 
 <link rel="stylesheet" href="css/style.css">
 
@@ -13,7 +13,7 @@
 
 <body>
 
-<!-- CHỌN BÀI -->
+<!-- MÀN CHỌN BÀI -->
 
 <div id="select-screen">
 
@@ -31,21 +31,27 @@
 
 </div>
 
-<!-- CHIẾN ĐẤU -->
+<!-- MÀN CHIẾN ĐẤU -->
 
 <div id="battle-screen">
 
     <div class="battle-layout">
 
+        <!-- NHẬT KÝ -->
+
         <div class="side-panel">
 
-            <h2>📜 Nhật Ký</h2>
+            <h2>📜 Nhật Ký Trận Đấu</h2>
 
             <div id="battle-log"></div>
 
         </div>
 
+        <!-- SÂN ĐẤU -->
+
         <div class="arena">
+
+            <!-- HP -->
 
             <div class="top-hp">
 
@@ -56,11 +62,17 @@
                     </div>
 
                     <div class="hp-bar">
-                        <div id="enemy-hp-fill" class="hp-fill"></div>
+
+                        <div
+                        id="enemy-hp-fill"
+                        class="hp-fill">
+
+                        </div>
+
                     </div>
 
                     <div id="enemy-hp">
-                        50/50
+                        50 / 50
                     </div>
 
                 </div>
@@ -72,36 +84,73 @@
                     </div>
 
                     <div class="hp-bar">
-                        <div id="player-hp-fill" class="hp-fill"></div>
+
+                        <div
+                        id="player-hp-fill"
+                        class="hp-fill">
+
+                        </div>
+
                     </div>
 
                     <div id="player-hp">
-                        50/50
+                        50 / 50
                     </div>
 
                 </div>
 
             </div>
 
+            <!-- TIMER -->
+
+            <div class="turn-timer">
+
+                ⏳ Còn:
+
+                <span id="timer">
+                    10
+                </span>
+
+                giây
+
+            </div>
+
+            <!-- LƯỢT -->
+
+            <div id="turn-text">
+
+                Lượt của bạn
+
+            </div>
+
+            <!-- THẺ BÀI -->
+
             <div class="battle-row">
 
-                <div id="enemy-card"></div>
+                <div id="enemy-card">
+
+                </div>
 
                 <div class="vs">
                     VS
                 </div>
 
-                <div id="player-card"></div>
+                <div id="player-card">
+
+                </div>
 
             </div>
 
+            <!-- NÚT -->
+
             <div class="actions">
-		<div id="turn-text">
-  		  Lượt của bạn
-		</div>
 
                 <button id="attackBtn">
                     ⚔️ TẤN CÔNG
+                </button>
+
+                <button id="useItemBtn">
+                    🎒 DÙNG VẬT PHẨM
                 </button>
 
                 <button id="playAgainBtn">
@@ -112,11 +161,17 @@
 
         </div>
 
+        <!-- KHO ĐỒ -->
+
         <div class="side-panel">
 
-            <h2>🎒 Kho Vật Phẩm</h2>
+            <h2>
+                🎒 Kho Vật Phẩm
+            </h2>
 
-            <div id="inventory"></div>
+            <div id="inventory">
+
+            </div>
 
         </div>
 
